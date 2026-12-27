@@ -163,6 +163,9 @@
         "nsis"
       ]
     },
+    "nsis": {
+      "include": "assets/installer.nsh"
+    },
     "linux": {
       "target": [
         "AppImage"
